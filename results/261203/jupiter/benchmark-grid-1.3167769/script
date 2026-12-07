@@ -1,0 +1,108 @@
+#!/usr/bin/env bash
+# shellcheck disable=SC1091,SC2050,SC2170
+# Production Benchmark_Grid run with the coll/han workaround for the MPI_Finalize
+# crash, and with the MPI layout given on the command line, e.g.
+#   sbatch run.gpu.sh 1.1.2.4                                  # 2 nodes
+#   sbatch --nodes=32  -J benchmark-grid-32  run.gpu.sh 1.4.4.8
+#   sbatch --nodes=64  -J benchmark-grid-64  run.gpu.sh 1.4.8.8
+#   sbatch --nodes=128 -J benchmark-grid-128 run.gpu.sh 1.8.8.8
+#   sbatch --nodes=256 -J benchmark-grid-256 run.gpu.sh 1.8.8.16
+# The layout must multiply to nodes x 4. Layouts that split x (2.x.x.x) were
+# ~15-20% slower per node than 1.x.x.x at 32-64 nodes on a comparable number of
+# racks (node placement itself causes +-10-25% variation between allocations).
+# Set COLL to override the coll exclusion, e.g. COLL=^ucc,han,cuda sbatch ...
+# UCX_PROTO_ENABLE defaults to n here (see below); PROTO=y sbatch ... restores the UCX default.
+
+#SBATCH -A e-ben-2026b10-092
+#SBATCH -J benchmark-grid
+#SBATCH -t 1:00:00
+#SBATCH --nodes=2
+#SBATCH --ntasks-per-node=4
+#SBATCH --cpus-per-task=72
+#SBATCH --gpus-per-task=1
+#SBATCH --gres=gpu:4
+#SBATCH --partition=booster
+#SBATCH --output=%x.%j.out
+#SBATCH --error=%x.%j.err
+#SBATCH --exclusive
+#SBATCH --mem=0
+
+if (( $# != 1 )); then
+	echo "usage: sbatch [--nodes=N] $(basename "$0") <mpi layout x.y.z.t>" 1>&2
+	exit 1
+fi
+mpi=$1
+nranks=1
+for f in ${mpi//./ }; do nranks=$((nranks * f)); done
+if (( nranks != SLURM_NTASKS )); then
+	echo "error: layout ${mpi} has ${nranks} ranks, job has ${SLURM_NTASKS}" 1>&2
+	exit 1
+fi
+
+# load environment #############################################################
+env_cfg="${HOME}/.config/grid-benchmark/grid-env"
+if [ ! -f "${env_cfg}" ]; then
+	echo "error: ${env_cfg} does not exists"
+	exit 1
+fi
+env_dir="$(readlink -f "$(cat "${env_cfg}")")"
+source "${env_dir}/env.sh" gpu  # load environment
+ulimit -c 0
+
+# application and parameters ###################################################
+app="${env_dir}/prefix/gridbench_gpu/bin/Benchmark_Grid"
+
+export OMP_NUM_THREADS=72
+export OMPI_MCA_btl=^uct,openib
+export UCX_TLS=gdr_copy,rc,rc_x,sm,cuda_copy,cuda_ipc
+export UCX_RNDV_SCHEME=put_zcopy
+export UCX_RNDV_THRESH=16384
+export UCX_IB_GPU_DIRECT_RDMA=yes
+export UCX_MEMTYPE_CACHE=n
+export OMPI_MCA_coll=${COLL:-^ucc,han}
+# UCX 1.19's v2 protocol selection asserts/segfaults in MPI_Sendrecv at the first
+# halo exchange on 128+ nodes (jobs 3152972, 3164076, 3166138); v1 avoids it.
+# Set PROTO=y to get the UCX default back.
+export UCX_PROTO_ENABLE=${PROTO:-n}
+
+# collect job information (after the exports, so env records the real settings)
+job_info_dir=job/${SLURM_JOB_NAME}.${SLURM_JOB_ID}
+mkdir -p "${job_info_dir}"
+
+date                         > "${job_info_dir}/start-date"
+echo "epoch $(date '+%s')" >> "${job_info_dir}/start-date"
+set                          > "${job_info_dir}/env"
+ldd "${app}"                 > "${job_info_dir}/ldd"
+md5sum "${app}"              > "${job_info_dir}/app-hash"
+readelf -a "${app}"          > "${job_info_dir}/elf" 2>/dev/null
+echo "${SLURM_JOB_NODELIST}" > "${job_info_dir}/nodes"
+cp "${BASH_SOURCE[0]}"       "${job_info_dir}/script"
+echo "${mpi}"                > "${job_info_dir}/mpi-layout"
+
+# start GPU telemetry ##########################################################
+tmp=$(mktemp)
+coproc nvidia-smi dmon -o DT &> "${tmp}"
+
+# run! #########################################################################
+srun -n "${SLURM_NTASKS}" "${env_dir}/gpu-mpi-wrapper.sh" \
+  "${app}" \
+	--json-out "${job_info_dir}/result.json" \
+	--mpi "${mpi}" --accelerator-threads 8 --threads 72 \
+	--comms-concurrent --comms-overlap --dslash-unroll \
+	--shm 8192 --shm-mpi 1 &> "${job_info_dir}/log"
+rc=$?
+
+# process telemetry data #######################################################
+kill -INT "${COPROC_PID}"
+"${env_dir}/dmon-to-db.sh" "${tmp}" "${job_info_dir}/telemetry.db" 'nvidia_smi'
+
+date > "${job_info_dir}/end-date"
+echo "epoch $(date '+%s')" >> "${job_info_dir}/end-date"
+# success now means srun exited cleanly (i.e. MPI_Finalize did not crash)
+if (( rc == 0 )); then
+	touch "${job_info_dir}/success"
+else
+	echo "srun exit code ${rc}" > "${job_info_dir}/failed"
+fi
+
+################################################################################

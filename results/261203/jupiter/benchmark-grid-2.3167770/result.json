@@ -1,0 +1,509 @@
+{
+  "SU4": [
+    {
+      "GBps": 654.6415215356047,
+      "GFlops": 878.6449767497193,
+      "L": 8,
+      "size_MB": 6.0
+    },
+    {
+      "GBps": 8029.341792228391,
+      "GFlops": 10776.800126883425,
+      "L": 16,
+      "size_MB": 96.0
+    },
+    {
+      "GBps": 10307.791502646938,
+      "GFlops": 13834.88356182978,
+      "L": 24,
+      "size_MB": 486.0
+    },
+    {
+      "GBps": 12288.217874654109,
+      "GFlops": 16492.96684305063,
+      "L": 32,
+      "size_MB": 1536.0
+    },
+    {
+      "GBps": 12935.943547272393,
+      "GFlops": 17362.32952451161,
+      "L": 40,
+      "size_MB": 3750.0
+    },
+    {
+      "GBps": 13173.759172839722,
+      "GFlops": 17681.52025397707,
+      "L": 48,
+      "size_MB": 7776.0
+    }
+  ],
+  "axpy": [
+    {
+      "GBps": 331.35441115559854,
+      "GFlops": 29.64909081872153,
+      "L": 8,
+      "size_MB": 3.0
+    },
+    {
+      "GBps": 4554.667395413449,
+      "GFlops": 407.54473973871393,
+      "L": 16,
+      "size_MB": 48.0
+    },
+    {
+      "GBps": 8519.298042148714,
+      "GFlops": 762.293884914699,
+      "L": 24,
+      "size_MB": 243.0
+    },
+    {
+      "GBps": 10904.828112646874,
+      "GFlops": 975.7475023399943,
+      "L": 32,
+      "size_MB": 768.0
+    },
+    {
+      "GBps": 11764.970965296627,
+      "GFlops": 1052.7117819653868,
+      "L": 40,
+      "size_MB": 1875.0
+    },
+    {
+      "GBps": 12039.943737916361,
+      "GFlops": 1077.3159291673076,
+      "L": 48,
+      "size_MB": 3888.0
+    },
+    {
+      "GBps": 12148.983116233916,
+      "GFlops": 1087.0726075808507,
+      "L": 56,
+      "size_MB": 7203.0
+    },
+    {
+      "GBps": 12210.571302104796,
+      "GFlops": 1092.5834251670049,
+      "L": 64,
+      "size_MB": 12288.0
+    }
+  ],
+  "comms": [
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 2,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 1.004171122480461,
+        "max": 717.4744897959183,
+        "mean": 691.1677971099971
+      },
+      "shared_mem": true,
+      "time_usec": 50.865
+    },
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 3,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.12809610897525106,
+        "max": 175.78125,
+        "mean": 173.43981253083376
+      },
+      "shared_mem": false,
+      "time_usec": 202.7
+    },
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 6,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.7931732917662979,
+        "max": 717.4744897959182,
+        "mean": 700.9520486491874
+      },
+      "shared_mem": true,
+      "time_usec": 50.155
+    },
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 7,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.04329630560979838,
+        "max": 174.90671641791045,
+        "mean": 174.08824184802793
+      },
+      "shared_mem": false,
+      "time_usec": 201.945
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 2,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.3788542313785015,
+        "max": 892.1228853383458,
+        "mean": 878.7435197185705
+      },
+      "shared_mem": true,
+      "time_usec": 135.025
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 3,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.01152322389701735,
+        "max": 181.14861641221373,
+        "mean": 180.9359131250286
+      },
+      "shared_mem": false,
+      "time_usec": 655.77
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 6,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.5050490391535416,
+        "max": 892.122885338346,
+        "mean": 876.5687333776596
+      },
+      "shared_mem": true,
+      "time_usec": 135.36
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 7,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.01573659059462526,
+        "max": 181.14861641221373,
+        "mean": 180.86144709164077
+      },
+      "shared_mem": false,
+      "time_usec": 656.04
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 2,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.21283846146588983,
+        "max": 943.7919463087246,
+        "mean": 938.2975529199819
+      },
+      "shared_mem": true,
+      "time_usec": 299.745
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 3,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.00726413998597144,
+        "max": 182.7485380116959,
+        "mean": 182.60259831323893
+      },
+      "shared_mem": false,
+      "time_usec": 1540.23
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 6,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.17981336469558612,
+        "max": 943.7919463087248,
+        "mean": 937.8438760878989
+      },
+      "shared_mem": true,
+      "time_usec": 299.89
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 7,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.007170180020978166,
+        "max": 182.7485380116959,
+        "mean": 182.61030474007654
+      },
+      "shared_mem": false,
+      "time_usec": 1540.165
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 2,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.10459874874287403,
+        "max": 965.4066893673111,
+        "mean": 961.217201389375
+      },
+      "shared_mem": true,
+      "time_usec": 571.48
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 3,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.0028654598564685925,
+        "max": 183.3499353304406,
+        "mean": 183.2768325884702
+      },
+      "shared_mem": false,
+      "time_usec": 2997.195
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 6,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.09991772509011455,
+        "max": 965.4066893673111,
+        "mean": 961.0406260661144
+      },
+      "shared_mem": true,
+      "time_usec": 571.585
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 7,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.004400397991354564,
+        "max": 183.3499353304406,
+        "mean": 183.22059235553007
+      },
+      "shared_mem": false,
+      "time_usec": 2998.115
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 2,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.07354222842519915,
+        "max": 974.5572381930185,
+        "mean": 972.0024883263702
+      },
+      "shared_mem": true,
+      "time_usec": 976.56
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 3,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.0024942190827048818,
+        "max": 183.56579965190488,
+        "mean": 183.5097282207332
+      },
+      "shared_mem": false,
+      "time_usec": 5172.58
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 6,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.06825322534247057,
+        "max": 973.5576923076924,
+        "mean": 971.9975116863701
+      },
+      "shared_mem": true,
+      "time_usec": 976.565
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 7,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.0026487116342067186,
+        "max": 183.56579965190483,
+        "mean": 183.49411948919584
+      },
+      "shared_mem": false,
+      "time_usec": 5173.02
+    }
+  ],
+  "flops": {
+    "comparison_point_Gflops": 21686.812696935565,
+    "results": [
+      {
+        "Gflops_dwf4": 1517.5109804281908,
+        "Gflops_dwf4_sp4_2as": 3753.1191565977574,
+        "Gflops_dwf4_sp4_fund": 2542.4589825333396,
+        "Gflops_dwf4_su4": 2532.735624986022,
+        "Gflops_staggered": 40.521197158173706,
+        "Gflops_wilson": 117.90584707646178,
+        "Gflops_wilson_sp4_2as": 329.39434785588634,
+        "Gflops_wilson_sp4_fund": 218.34214057655822,
+        "L": 8,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 6325.8782983713845,
+        "Gflops_dwf4_sp4_2as": 13228.947893067514,
+        "Gflops_dwf4_sp4_fund": 9698.525332837109,
+        "Gflops_dwf4_su4": 9681.001823708206,
+        "Gflops_staggered": 182.93090282054442,
+        "Gflops_wilson": 654.2983518805465,
+        "Gflops_wilson_sp4_2as": 1643.8240659414905,
+        "Gflops_wilson_sp4_fund": 1100.1645097407084,
+        "L": 12,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 13776.551810432471,
+        "Gflops_dwf4_sp4_2as": 26489.580586203265,
+        "Gflops_dwf4_sp4_fund": 19967.15368170498,
+        "Gflops_dwf4_su4": 20023.862878360906,
+        "Gflops_staggered": 540.298953275062,
+        "Gflops_wilson": 2049.4772552760783,
+        "Gflops_wilson_sp4_2as": 4743.419488824461,
+        "Gflops_wilson_sp4_fund": 3310.2763186740917,
+        "L": 16,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 20545.07778195864,
+        "Gflops_dwf4_sp4_2as": 30197.264404025955,
+        "Gflops_dwf4_sp4_fund": 25994.878775770456,
+        "Gflops_dwf4_su4": 25962.359150564505,
+        "Gflops_staggered": 2245.1449424269263,
+        "Gflops_wilson": 7267.8914478509605,
+        "Gflops_wilson_sp4_2as": 12768.847049562108,
+        "Gflops_wilson_sp4_fund": 10685.247263730273,
+        "L": 24,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 22828.547611912494,
+        "Gflops_dwf4_sp4_2as": 34426.62533675124,
+        "Gflops_dwf4_sp4_fund": 29758.806454526788,
+        "Gflops_dwf4_su4": 29623.33942809264,
+        "Gflops_staggered": 4670.190730103457,
+        "Gflops_wilson": 12252.105160662122,
+        "Gflops_wilson_sp4_2as": 16723.018218229103,
+        "Gflops_wilson_sp4_fund": 15665.000933706817,
+        "L": 32,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 1423.4370057531944,
+        "Gflops_dwf4_sp4_2as": 3180.131237937689,
+        "Gflops_dwf4_sp4_fund": 2210.890008199602,
+        "Gflops_dwf4_su4": 2231.9361437947146,
+        "Gflops_staggered": 31.482967464134084,
+        "Gflops_wilson": 128.04168023445132,
+        "Gflops_wilson_sp4_2as": 314.80862027555185,
+        "Gflops_wilson_sp4_fund": 211.55810616929702,
+        "L": 8,
+        "Precision": "FP64"
+      },
+      {
+        "Gflops_dwf4": 4719.324452472341,
+        "Gflops_dwf4_sp4_2as": 7538.092344765266,
+        "Gflops_dwf4_sp4_fund": 5904.071181413742,
+        "Gflops_dwf4_su4": 5881.7806959947475,
+        "Gflops_staggered": 176.13911187209533,
+        "Gflops_wilson": 636.0939447196038,
+        "Gflops_wilson_sp4_2as": 1453.9115192319182,
+        "Gflops_wilson_sp4_fund": 1014.3470063694267,
+        "L": 12,
+        "Precision": "FP64"
+      },
+      {
+        "Gflops_dwf4": 8953.229945618106,
+        "Gflops_dwf4_sp4_2as": 10631.132685587003,
+        "Gflops_dwf4_sp4_fund": 8475.878152832871,
+        "Gflops_dwf4_su4": 8472.311297728484,
+        "Gflops_staggered": 498.3759306692856,
+        "Gflops_wilson": 1833.365609974398,
+        "Gflops_wilson_sp4_2as": 3355.199185513781,
+        "Gflops_wilson_sp4_fund": 2479.8801734331887,
+        "L": 16,
+        "Precision": "FP64"
+      },
+      {
+        "Gflops_dwf4": 10265.306360177952,
+        "Gflops_dwf4_sp4_2as": 12607.839013699813,
+        "Gflops_dwf4_sp4_fund": 10566.165767621233,
+        "Gflops_dwf4_su4": 10553.729492409964,
+        "Gflops_staggered": 1710.1086473503829,
+        "Gflops_wilson": 5171.254627267245,
+        "Gflops_wilson_sp4_2as": 6706.047809634279,
+        "Gflops_wilson_sp4_fund": 5616.1333039453375,
+        "L": 24,
+        "Precision": "FP64"
+      },
+      {
+        "Gflops_dwf4": 11195.287738194143,
+        "Gflops_dwf4_sp4_2as": 13327.779643742779,
+        "Gflops_dwf4_sp4_fund": 11476.323450612788,
+        "Gflops_dwf4_su4": 11470.819985344462,
+        "Gflops_staggered": 2805.3547489424486,
+        "Gflops_wilson": 6646.228095244833,
+        "Gflops_wilson_sp4_2as": 7522.556577316898,
+        "Gflops_wilson_sp4_fund": 7069.817085768297,
+        "L": 32,
+        "Precision": "FP64"
+      }
+    ]
+  },
+  "geometry": {
+    "mpi": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "nodes": 2,
+    "pattern": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "ranks": 8,
+    "shm": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "hostnames": [
+    "jpbo-033-15.jupiter.internal",
+    "jpbo-033-15.jupiter.internal",
+    "jpbo-033-15.jupiter.internal",
+    "jpbo-033-15.jupiter.internal",
+    "jpbo-033-16.jupiter.internal",
+    "jpbo-033-16.jupiter.internal",
+    "jpbo-033-16.jupiter.internal",
+    "jpbo-033-16.jupiter.internal"
+  ]
+}

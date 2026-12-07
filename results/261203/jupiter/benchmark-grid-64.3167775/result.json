@@ -1,0 +1,887 @@
+{
+  "SU4": [
+    {
+      "GBps": 538.2981166743225,
+      "GFlops": 722.4915020670647,
+      "L": 8,
+      "size_MB": 6.0
+    },
+    {
+      "GBps": 6865.896330051266,
+      "GFlops": 9215.25006103019,
+      "L": 16,
+      "size_MB": 96.0
+    },
+    {
+      "GBps": 9968.16749803098,
+      "GFlops": 13379.047939091626,
+      "L": 24,
+      "size_MB": 486.0
+    },
+    {
+      "GBps": 12099.665391969407,
+      "GFlops": 16239.89598470363,
+      "L": 32,
+      "size_MB": 1536.0
+    },
+    {
+      "GBps": 12872.548211138168,
+      "GFlops": 17277.24174469429,
+      "L": 40,
+      "size_MB": 3750.0
+    },
+    {
+      "GBps": 13151.855764734408,
+      "GFlops": 17652.121997263548,
+      "L": 48,
+      "size_MB": 7776.0
+    }
+  ],
+  "axpy": [
+    {
+      "GBps": 265.0527896806114,
+      "GFlops": 23.716522153995673,
+      "L": 8,
+      "size_MB": 3.0
+    },
+    {
+      "GBps": 3793.4348287896414,
+      "GFlops": 339.4308026908098,
+      "L": 16,
+      "size_MB": 48.0
+    },
+    {
+      "GBps": 7874.369951958837,
+      "GFlops": 704.5866962555896,
+      "L": 24,
+      "size_MB": 243.0
+    },
+    {
+      "GBps": 10615.3356215279,
+      "GFlops": 949.844152719295,
+      "L": 32,
+      "size_MB": 768.0
+    },
+    {
+      "GBps": 11677.753812257626,
+      "GFlops": 1044.9077232163716,
+      "L": 40,
+      "size_MB": 1875.0
+    },
+    {
+      "GBps": 12031.894517278495,
+      "GFlops": 1076.5956970965176,
+      "L": 48,
+      "size_MB": 3888.0
+    },
+    {
+      "GBps": 12151.307175216078,
+      "GFlops": 1087.2805608584,
+      "L": 56,
+      "size_MB": 7203.0
+    },
+    {
+      "GBps": 12235.40927444023,
+      "GFlops": 1094.8058893103307,
+      "L": 64,
+      "size_MB": 12288.0
+    }
+  ],
+  "comms": [
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 1,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.18866887551348574,
+        "max": 169.02043269230768,
+        "mean": 166.61729857819904
+      },
+      "shared_mem": false,
+      "time_usec": 211.0
+    },
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 2,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.05997171767581242,
+        "max": 170.6614077669903,
+        "mean": 169.0570075256666
+      },
+      "shared_mem": false,
+      "time_usec": 207.955
+    },
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 3,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.0946498120915007,
+        "max": 171.4939024390244,
+        "mean": 170.05465934650638
+      },
+      "shared_mem": false,
+      "time_usec": 206.735
+    },
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 5,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.07825619254968641,
+        "max": 169.83695652173913,
+        "mean": 168.17551244947262
+      },
+      "shared_mem": false,
+      "time_usec": 209.045
+    },
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 6,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.04581660572943739,
+        "max": 169.83695652173913,
+        "mean": 168.95544982698962
+      },
+      "shared_mem": false,
+      "time_usec": 208.08
+    },
+    {
+      "L": 16,
+      "bytes": 4718592,
+      "dir": 7,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.12376944325986279,
+        "max": 172.33455882352942,
+        "mean": 170.2152125496272
+      },
+      "shared_mem": false,
+      "time_usec": 206.54
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 1,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.019199940045166956,
+        "max": 179.23314765861028,
+        "mean": 178.83199130349593
+      },
+      "shared_mem": false,
+      "time_usec": 663.485
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 2,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.030877705891504206,
+        "max": 179.504302193646,
+        "mean": 179.06814528908407
+      },
+      "shared_mem": false,
+      "time_usec": 662.61
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 3,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.06329964280613244,
+        "max": 179.50430219364597,
+        "mean": 178.99520840876175
+      },
+      "shared_mem": false,
+      "time_usec": 662.88
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 5,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.03444051341565585,
+        "max": 179.2331476586103,
+        "mean": 178.68790661425862
+      },
+      "shared_mem": false,
+      "time_usec": 664.02
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 6,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.018835528802421397,
+        "max": 179.504302193646,
+        "mean": 179.0816586422362
+      },
+      "shared_mem": false,
+      "time_usec": 662.56
+    },
+    {
+      "L": 24,
+      "bytes": 15925248,
+      "dir": 7,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.04568924886040231,
+        "max": 179.77627840909088,
+        "mean": 179.12356300148699
+      },
+      "shared_mem": false,
+      "time_usec": 662.405
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 1,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.011702172507764745,
+        "max": 181.92108667529106,
+        "mean": 181.70365345479215
+      },
+      "shared_mem": false,
+      "time_usec": 1547.85
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 2,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.014223691544391431,
+        "max": 182.03883495145632,
+        "mean": 181.74122634133104
+      },
+      "shared_mem": false,
+      "time_usec": 1547.53
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 3,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.016852033242518844,
+        "max": 181.80349062702004,
+        "mean": 181.6039258733131
+      },
+      "shared_mem": false,
+      "time_usec": 1548.7
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 5,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.009895053842646379,
+        "max": 181.92108667529106,
+        "mean": 181.72948314519618
+      },
+      "shared_mem": false,
+      "time_usec": 1547.63
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 6,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.007747521737608546,
+        "max": 182.03883495145632,
+        "mean": 181.8299364807422
+      },
+      "shared_mem": false,
+      "time_usec": 1546.775
+    },
+    {
+      "L": 32,
+      "bytes": 37748736,
+      "dir": 7,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.014048338139862027,
+        "max": 181.92108667529106,
+        "mean": 181.61330733168887
+      },
+      "shared_mem": false,
+      "time_usec": 1548.62
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 1,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.006038578283840805,
+        "max": 182.8616532123835,
+        "mean": 182.75245193035454
+      },
+      "shared_mem": false,
+      "time_usec": 3005.795
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 2,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.0078407333009898,
+        "max": 182.983479763491,
+        "mean": 182.77312628204382
+      },
+      "shared_mem": false,
+      "time_usec": 3005.455
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 3,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.010035069554277768,
+        "max": 182.7399887724551,
+        "mean": 182.53049768230076
+      },
+      "shared_mem": false,
+      "time_usec": 3009.45
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 5,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.005545351366018071,
+        "max": 182.9225462037962,
+        "mean": 182.78012013615765
+      },
+      "shared_mem": false,
+      "time_usec": 3005.34
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 6,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.0056094400427252845,
+        "max": 182.9225462037962,
+        "mean": 182.81418481552726
+      },
+      "shared_mem": false,
+      "time_usec": 3004.78
+    },
+    {
+      "L": 40,
+      "bytes": 73728000,
+      "dir": 7,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.010947023689105146,
+        "max": 182.67921724309943,
+        "mean": 182.51776155778393
+      },
+      "shared_mem": false,
+      "time_usec": 3009.66
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 1,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.0034633203229592043,
+        "max": 183.3176419466976,
+        "mean": 183.2330673945398
+      },
+      "shared_mem": false,
+      "time_usec": 5180.39
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 2,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.00436173132271741,
+        "max": 183.35305196059497,
+        "mean": 183.2366045144191
+      },
+      "shared_mem": false,
+      "time_usec": 5180.29
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 3,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.00585568195834588,
+        "max": 183.03485345160047,
+        "mean": 182.94154832330983
+      },
+      "shared_mem": false,
+      "time_usec": 5188.645
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 5,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.0028420411670869576,
+        "max": 183.31764194669756,
+        "mean": 183.2477473346879
+      },
+      "shared_mem": false,
+      "time_usec": 5179.975
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 6,
+      "partial_shared_mem": true,
+      "rate_GBps": {
+        "error": 0.002672423877623104,
+        "max": 183.3530519605949,
+        "mean": 183.2827764513703
+      },
+      "shared_mem": false,
+      "time_usec": 5178.985
+    },
+    {
+      "L": 48,
+      "bytes": 127401984,
+      "dir": 7,
+      "partial_shared_mem": false,
+      "rate_GBps": {
+        "error": 0.006242937779080795,
+        "max": 183.0348534516005,
+        "mean": 182.93872772212828
+      },
+      "shared_mem": false,
+      "time_usec": 5188.725
+    }
+  ],
+  "flops": {
+    "comparison_point_Gflops": 14110.212901536886,
+    "results": [
+      {
+        "Gflops_dwf4": 839.1485080599064,
+        "Gflops_dwf4_sp4_2as": 1924.827448100928,
+        "Gflops_dwf4_sp4_fund": 1356.2744975927565,
+        "Gflops_dwf4_su4": 1343.4988848289279,
+        "Gflops_staggered": 22.587148370208546,
+        "Gflops_wilson": 71.9573355641535,
+        "Gflops_wilson_sp4_2as": 202.178004010489,
+        "Gflops_wilson_sp4_fund": 136.62030227575426,
+        "L": 8,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 2909.809348136289,
+        "Gflops_dwf4_sp4_2as": 5766.67439165701,
+        "Gflops_dwf4_sp4_fund": 4272.207816982749,
+        "Gflops_dwf4_su4": 4253.475346104195,
+        "Gflops_staggered": 117.36257093328197,
+        "Gflops_wilson": 391.01473187978786,
+        "Gflops_wilson_sp4_2as": 965.6389903159233,
+        "Gflops_wilson_sp4_fund": 656.6571004453241,
+        "L": 12,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 5721.517893198365,
+        "Gflops_dwf4_sp4_2as": 10456.766239064411,
+        "Gflops_dwf4_sp4_fund": 7153.926413164929,
+        "Gflops_dwf4_su4": 8075.783551056974,
+        "Gflops_staggered": 342.27133150130567,
+        "Gflops_wilson": 1154.4561182761875,
+        "Gflops_wilson_sp4_2as": 2705.6534640691525,
+        "Gflops_wilson_sp4_fund": 1864.4573630010125,
+        "L": 16,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 11555.910202724153,
+        "Gflops_dwf4_sp4_2as": 19185.023265619588,
+        "Gflops_dwf4_sp4_fund": 15396.346090129524,
+        "Gflops_dwf4_su4": 15416.555207846643,
+        "Gflops_staggered": 1347.8175804776372,
+        "Gflops_wilson": 4401.2806253886465,
+        "Gflops_wilson_sp4_2as": 9024.011868702479,
+        "Gflops_wilson_sp4_fund": 6777.30210125011,
+        "L": 24,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 16664.51560034962,
+        "Gflops_dwf4_sp4_2as": 26842.455633619727,
+        "Gflops_dwf4_sp4_fund": 21868.732856397153,
+        "Gflops_dwf4_su4": 21857.35640777036,
+        "Gflops_staggered": 2703.2875747152552,
+        "Gflops_wilson": 9339.081947224027,
+        "Gflops_wilson_sp4_2as": 15301.079162935695,
+        "Gflops_wilson_sp4_fund": 13546.475634031054,
+        "L": 32,
+        "Precision": "FP32"
+      },
+      {
+        "Gflops_dwf4": 745.5677847501242,
+        "Gflops_dwf4_sp4_2as": 1530.334609975499,
+        "Gflops_dwf4_sp4_fund": 1124.299664436193,
+        "Gflops_dwf4_su4": 1123.3182692879957,
+        "Gflops_staggered": 19.343844524482613,
+        "Gflops_wilson": 83.72278070962541,
+        "Gflops_wilson_sp4_2as": 209.41364435213293,
+        "Gflops_wilson_sp4_fund": 139.1114845442887,
+        "L": 8,
+        "Precision": "FP64"
+      },
+      {
+        "Gflops_dwf4": 2092.634566649772,
+        "Gflops_dwf4_sp4_2as": 3777.026377862777,
+        "Gflops_dwf4_sp4_fund": 2875.790305833254,
+        "Gflops_dwf4_su4": 2872.5914449917072,
+        "Gflops_staggered": 116.04213240356866,
+        "Gflops_wilson": 393.649222424679,
+        "Gflops_wilson_sp4_2as": 907.122688407238,
+        "Gflops_wilson_sp4_fund": 628.3140534995661,
+        "L": 12,
+        "Precision": "FP64"
+      },
+      {
+        "Gflops_dwf4": 3612.3192344497606,
+        "Gflops_dwf4_sp4_2as": 6134.306227729618,
+        "Gflops_dwf4_sp4_fund": 4843.358944475926,
+        "Gflops_dwf4_su4": 4830.61445233874,
+        "Gflops_staggered": 321.76827998680443,
+        "Gflops_wilson": 1063.9140948676757,
+        "Gflops_wilson_sp4_2as": 2266.4340171343238,
+        "Gflops_wilson_sp4_fund": 1592.135473122588,
+        "L": 16,
+        "Precision": "FP64"
+      },
+      {
+        "Gflops_dwf4": 6410.600457892902,
+        "Gflops_dwf4_sp4_2as": 10170.54538645874,
+        "Gflops_dwf4_sp4_fund": 8283.120360186596,
+        "Gflops_dwf4_su4": 8275.610162472902,
+        "Gflops_staggered": 1006.8487748557445,
+        "Gflops_wilson": 3366.0721516407366,
+        "Gflops_wilson_sp4_2as": 5318.230552747343,
+        "Gflops_wilson_sp4_fund": 4433.352302187062,
+        "L": 24,
+        "Precision": "FP64"
+      },
+      {
+        "Gflops_dwf4": 8901.700985052095,
+        "Gflops_dwf4_sp4_2as": 9280.726636500502,
+        "Gflops_dwf4_sp4_fund": 8318.452348781844,
+        "Gflops_dwf4_su4": 8827.30944330246,
+        "Gflops_staggered": 1720.5473138016844,
+        "Gflops_wilson": 6090.2072756501675,
+        "Gflops_wilson_sp4_2as": 6350.446597398218,
+        "Gflops_wilson_sp4_fund": 5970.229658899671,
+        "L": 32,
+        "Precision": "FP64"
+      }
+    ]
+  },
+  "geometry": {
+    "mpi": [
+      1,
+      4,
+      8,
+      8
+    ],
+    "nodes": 64,
+    "pattern": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "ranks": 256,
+    "shm": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "hostnames": [
+    "jpbo-086-33.jupiter.internal",
+    "jpbo-086-33.jupiter.internal",
+    "jpbo-086-33.jupiter.internal",
+    "jpbo-086-33.jupiter.internal",
+    "jpbo-086-34.jupiter.internal",
+    "jpbo-086-34.jupiter.internal",
+    "jpbo-086-34.jupiter.internal",
+    "jpbo-086-34.jupiter.internal",
+    "jpbo-086-35.jupiter.internal",
+    "jpbo-086-35.jupiter.internal",
+    "jpbo-086-35.jupiter.internal",
+    "jpbo-086-35.jupiter.internal",
+    "jpbo-086-36.jupiter.internal",
+    "jpbo-086-36.jupiter.internal",
+    "jpbo-086-36.jupiter.internal",
+    "jpbo-086-36.jupiter.internal",
+    "jpbo-086-37.jupiter.internal",
+    "jpbo-086-37.jupiter.internal",
+    "jpbo-086-37.jupiter.internal",
+    "jpbo-086-37.jupiter.internal",
+    "jpbo-086-38.jupiter.internal",
+    "jpbo-086-38.jupiter.internal",
+    "jpbo-086-38.jupiter.internal",
+    "jpbo-086-38.jupiter.internal",
+    "jpbo-086-39.jupiter.internal",
+    "jpbo-086-39.jupiter.internal",
+    "jpbo-086-39.jupiter.internal",
+    "jpbo-086-39.jupiter.internal",
+    "jpbo-086-40.jupiter.internal",
+    "jpbo-086-40.jupiter.internal",
+    "jpbo-086-40.jupiter.internal",
+    "jpbo-086-40.jupiter.internal",
+    "jpbo-086-41.jupiter.internal",
+    "jpbo-086-41.jupiter.internal",
+    "jpbo-086-41.jupiter.internal",
+    "jpbo-086-41.jupiter.internal",
+    "jpbo-086-42.jupiter.internal",
+    "jpbo-086-42.jupiter.internal",
+    "jpbo-086-42.jupiter.internal",
+    "jpbo-086-42.jupiter.internal",
+    "jpbo-086-43.jupiter.internal",
+    "jpbo-086-43.jupiter.internal",
+    "jpbo-086-43.jupiter.internal",
+    "jpbo-086-43.jupiter.internal",
+    "jpbo-086-44.jupiter.internal",
+    "jpbo-086-44.jupiter.internal",
+    "jpbo-086-44.jupiter.internal",
+    "jpbo-086-44.jupiter.internal",
+    "jpbo-086-45.jupiter.internal",
+    "jpbo-086-45.jupiter.internal",
+    "jpbo-086-45.jupiter.internal",
+    "jpbo-086-45.jupiter.internal",
+    "jpbo-086-46.jupiter.internal",
+    "jpbo-086-46.jupiter.internal",
+    "jpbo-086-46.jupiter.internal",
+    "jpbo-086-46.jupiter.internal",
+    "jpbo-086-47.jupiter.internal",
+    "jpbo-086-47.jupiter.internal",
+    "jpbo-086-47.jupiter.internal",
+    "jpbo-086-47.jupiter.internal",
+    "jpbo-086-48.jupiter.internal",
+    "jpbo-086-48.jupiter.internal",
+    "jpbo-086-48.jupiter.internal",
+    "jpbo-086-48.jupiter.internal",
+    "jpbo-088-01.jupiter.internal",
+    "jpbo-088-01.jupiter.internal",
+    "jpbo-088-01.jupiter.internal",
+    "jpbo-088-01.jupiter.internal",
+    "jpbo-088-02.jupiter.internal",
+    "jpbo-088-02.jupiter.internal",
+    "jpbo-088-02.jupiter.internal",
+    "jpbo-088-02.jupiter.internal",
+    "jpbo-088-03.jupiter.internal",
+    "jpbo-088-03.jupiter.internal",
+    "jpbo-088-03.jupiter.internal",
+    "jpbo-088-03.jupiter.internal",
+    "jpbo-088-04.jupiter.internal",
+    "jpbo-088-04.jupiter.internal",
+    "jpbo-088-04.jupiter.internal",
+    "jpbo-088-04.jupiter.internal",
+    "jpbo-088-05.jupiter.internal",
+    "jpbo-088-05.jupiter.internal",
+    "jpbo-088-05.jupiter.internal",
+    "jpbo-088-05.jupiter.internal",
+    "jpbo-088-06.jupiter.internal",
+    "jpbo-088-06.jupiter.internal",
+    "jpbo-088-06.jupiter.internal",
+    "jpbo-088-06.jupiter.internal",
+    "jpbo-088-07.jupiter.internal",
+    "jpbo-088-07.jupiter.internal",
+    "jpbo-088-07.jupiter.internal",
+    "jpbo-088-07.jupiter.internal",
+    "jpbo-088-08.jupiter.internal",
+    "jpbo-088-08.jupiter.internal",
+    "jpbo-088-08.jupiter.internal",
+    "jpbo-088-08.jupiter.internal",
+    "jpbo-088-09.jupiter.internal",
+    "jpbo-088-09.jupiter.internal",
+    "jpbo-088-09.jupiter.internal",
+    "jpbo-088-09.jupiter.internal",
+    "jpbo-088-10.jupiter.internal",
+    "jpbo-088-10.jupiter.internal",
+    "jpbo-088-10.jupiter.internal",
+    "jpbo-088-10.jupiter.internal",
+    "jpbo-088-11.jupiter.internal",
+    "jpbo-088-11.jupiter.internal",
+    "jpbo-088-11.jupiter.internal",
+    "jpbo-088-11.jupiter.internal",
+    "jpbo-088-12.jupiter.internal",
+    "jpbo-088-12.jupiter.internal",
+    "jpbo-088-12.jupiter.internal",
+    "jpbo-088-12.jupiter.internal",
+    "jpbo-088-13.jupiter.internal",
+    "jpbo-088-13.jupiter.internal",
+    "jpbo-088-13.jupiter.internal",
+    "jpbo-088-13.jupiter.internal",
+    "jpbo-088-14.jupiter.internal",
+    "jpbo-088-14.jupiter.internal",
+    "jpbo-088-14.jupiter.internal",
+    "jpbo-088-14.jupiter.internal",
+    "jpbo-088-15.jupiter.internal",
+    "jpbo-088-15.jupiter.internal",
+    "jpbo-088-15.jupiter.internal",
+    "jpbo-088-15.jupiter.internal",
+    "jpbo-088-16.jupiter.internal",
+    "jpbo-088-16.jupiter.internal",
+    "jpbo-088-16.jupiter.internal",
+    "jpbo-088-16.jupiter.internal",
+    "jpbo-088-33.jupiter.internal",
+    "jpbo-088-33.jupiter.internal",
+    "jpbo-088-33.jupiter.internal",
+    "jpbo-088-33.jupiter.internal",
+    "jpbo-088-34.jupiter.internal",
+    "jpbo-088-34.jupiter.internal",
+    "jpbo-088-34.jupiter.internal",
+    "jpbo-088-34.jupiter.internal",
+    "jpbo-088-35.jupiter.internal",
+    "jpbo-088-35.jupiter.internal",
+    "jpbo-088-35.jupiter.internal",
+    "jpbo-088-35.jupiter.internal",
+    "jpbo-088-36.jupiter.internal",
+    "jpbo-088-36.jupiter.internal",
+    "jpbo-088-36.jupiter.internal",
+    "jpbo-088-36.jupiter.internal",
+    "jpbo-088-37.jupiter.internal",
+    "jpbo-088-37.jupiter.internal",
+    "jpbo-088-37.jupiter.internal",
+    "jpbo-088-37.jupiter.internal",
+    "jpbo-088-38.jupiter.internal",
+    "jpbo-088-38.jupiter.internal",
+    "jpbo-088-38.jupiter.internal",
+    "jpbo-088-38.jupiter.internal",
+    "jpbo-088-39.jupiter.internal",
+    "jpbo-088-39.jupiter.internal",
+    "jpbo-088-39.jupiter.internal",
+    "jpbo-088-39.jupiter.internal",
+    "jpbo-088-40.jupiter.internal",
+    "jpbo-088-40.jupiter.internal",
+    "jpbo-088-40.jupiter.internal",
+    "jpbo-088-40.jupiter.internal",
+    "jpbo-088-41.jupiter.internal",
+    "jpbo-088-41.jupiter.internal",
+    "jpbo-088-41.jupiter.internal",
+    "jpbo-088-41.jupiter.internal",
+    "jpbo-088-42.jupiter.internal",
+    "jpbo-088-42.jupiter.internal",
+    "jpbo-088-42.jupiter.internal",
+    "jpbo-088-42.jupiter.internal",
+    "jpbo-088-43.jupiter.internal",
+    "jpbo-088-43.jupiter.internal",
+    "jpbo-088-43.jupiter.internal",
+    "jpbo-088-43.jupiter.internal",
+    "jpbo-088-44.jupiter.internal",
+    "jpbo-088-44.jupiter.internal",
+    "jpbo-088-44.jupiter.internal",
+    "jpbo-088-44.jupiter.internal",
+    "jpbo-088-45.jupiter.internal",
+    "jpbo-088-45.jupiter.internal",
+    "jpbo-088-45.jupiter.internal",
+    "jpbo-088-45.jupiter.internal",
+    "jpbo-088-46.jupiter.internal",
+    "jpbo-088-46.jupiter.internal",
+    "jpbo-088-46.jupiter.internal",
+    "jpbo-088-46.jupiter.internal",
+    "jpbo-088-47.jupiter.internal",
+    "jpbo-088-47.jupiter.internal",
+    "jpbo-088-47.jupiter.internal",
+    "jpbo-088-47.jupiter.internal",
+    "jpbo-088-48.jupiter.internal",
+    "jpbo-088-48.jupiter.internal",
+    "jpbo-088-48.jupiter.internal",
+    "jpbo-088-48.jupiter.internal",
+    "jpbo-089-01.jupiter.internal",
+    "jpbo-089-01.jupiter.internal",
+    "jpbo-089-01.jupiter.internal",
+    "jpbo-089-01.jupiter.internal",
+    "jpbo-089-02.jupiter.internal",
+    "jpbo-089-02.jupiter.internal",
+    "jpbo-089-02.jupiter.internal",
+    "jpbo-089-02.jupiter.internal",
+    "jpbo-089-03.jupiter.internal",
+    "jpbo-089-03.jupiter.internal",
+    "jpbo-089-03.jupiter.internal",
+    "jpbo-089-03.jupiter.internal",
+    "jpbo-089-04.jupiter.internal",
+    "jpbo-089-04.jupiter.internal",
+    "jpbo-089-04.jupiter.internal",
+    "jpbo-089-04.jupiter.internal",
+    "jpbo-089-05.jupiter.internal",
+    "jpbo-089-05.jupiter.internal",
+    "jpbo-089-05.jupiter.internal",
+    "jpbo-089-05.jupiter.internal",
+    "jpbo-089-06.jupiter.internal",
+    "jpbo-089-06.jupiter.internal",
+    "jpbo-089-06.jupiter.internal",
+    "jpbo-089-06.jupiter.internal",
+    "jpbo-089-07.jupiter.internal",
+    "jpbo-089-07.jupiter.internal",
+    "jpbo-089-07.jupiter.internal",
+    "jpbo-089-07.jupiter.internal",
+    "jpbo-089-08.jupiter.internal",
+    "jpbo-089-08.jupiter.internal",
+    "jpbo-089-08.jupiter.internal",
+    "jpbo-089-08.jupiter.internal",
+    "jpbo-089-09.jupiter.internal",
+    "jpbo-089-09.jupiter.internal",
+    "jpbo-089-09.jupiter.internal",
+    "jpbo-089-09.jupiter.internal",
+    "jpbo-089-10.jupiter.internal",
+    "jpbo-089-10.jupiter.internal",
+    "jpbo-089-10.jupiter.internal",
+    "jpbo-089-10.jupiter.internal",
+    "jpbo-089-11.jupiter.internal",
+    "jpbo-089-11.jupiter.internal",
+    "jpbo-089-11.jupiter.internal",
+    "jpbo-089-11.jupiter.internal",
+    "jpbo-089-12.jupiter.internal",
+    "jpbo-089-12.jupiter.internal",
+    "jpbo-089-12.jupiter.internal",
+    "jpbo-089-12.jupiter.internal",
+    "jpbo-089-13.jupiter.internal",
+    "jpbo-089-13.jupiter.internal",
+    "jpbo-089-13.jupiter.internal",
+    "jpbo-089-13.jupiter.internal",
+    "jpbo-089-14.jupiter.internal",
+    "jpbo-089-14.jupiter.internal",
+    "jpbo-089-14.jupiter.internal",
+    "jpbo-089-14.jupiter.internal",
+    "jpbo-089-15.jupiter.internal",
+    "jpbo-089-15.jupiter.internal",
+    "jpbo-089-15.jupiter.internal",
+    "jpbo-089-15.jupiter.internal",
+    "jpbo-089-16.jupiter.internal",
+    "jpbo-089-16.jupiter.internal",
+    "jpbo-089-16.jupiter.internal",
+    "jpbo-089-16.jupiter.internal"
+  ]
+}

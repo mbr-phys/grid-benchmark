@@ -25,9 +25,11 @@ if [ ! -f "${env_cfg}" ]; then
 fi
 env_dir="$(readlink -f "$(cat "${env_cfg}")")"
 source "${env_dir}/env.sh" gpu  # load environment
+ulimit -c 0
 
 # application and parameters ###################################################
 app="${env_dir}/prefix/gridbench_gpu/bin/Benchmark_Grid"
+mpi=1.1.2.4
 
 # collect job information ######################################################
 job_info_dir=job/${SLURM_JOB_NAME}.${SLURM_JOB_ID}
@@ -35,12 +37,12 @@ mkdir -p "${job_info_dir}"
 
 date                         > "${job_info_dir}/start-date"
 echo "epoch $(date '+%s')" >> "${job_info_dir}/start-date"
-set                          > "${job_info_dir}/env"
 ldd "${app}"                 > "${job_info_dir}/ldd"
 md5sum "${app}"              > "${job_info_dir}/app-hash"
-readelf -a "${app}"          > "${job_info_dir}/elf"
+readelf -a "${app}"          > "${job_info_dir}/elf" 2>/dev/null
 echo "${SLURM_JOB_NODELIST}" > "${job_info_dir}/nodes"
 cp "${BASH_SOURCE[0]}"       "${job_info_dir}/script"
+echo "${mpi}"                > "${job_info_dir}/mpi-layout"
 
 # start GPU telemetry ##########################################################
 tmp=$(mktemp)
@@ -54,16 +56,20 @@ export UCX_RNDV_SCHEME=put_zcopy
 export UCX_RNDV_THRESH=16384
 export UCX_IB_GPU_DIRECT_RDMA=yes
 export UCX_MEMTYPE_CACHE=n
-export OMPI_MCA_coll=^ucc
-export LD_PRELOAD=/usr/lib64/libc_malloc_debug.so.0
-export GLIBC_TUNABLES=glibc.malloc.check=3
+export UCX_PROTO_ENABLE=n
+# OpenMPI 5.0.8 (Stages/2026): coll/han double-frees its sub-communicators when
+# MPI_Finalize destroys communicators Grid leaves alive, corrupting the heap and
+# aborting every rank on multi-node runs. Excluding han has no measurable cost.
+export OMPI_MCA_coll=^ucc,han
+
+set > "${job_info_dir}/env"  # after the exports, so it records the settings used
 
 srun -n "${SLURM_NTASKS}" "${env_dir}/gpu-mpi-wrapper.sh" \
   "${app}" \
 	--json-out "${job_info_dir}/result.json" \
-	--mpi 1.1.2.4 --accelerator-threads 8 --threads 72 \
+	--mpi "${mpi}" --accelerator-threads 8 --threads 72 \
 	--comms-concurrent --comms-overlap --dslash-unroll \
-	--shm 8192 --shm-mpi 0 &> "${job_info_dir}/log"
+	--shm 8192 --shm-mpi 1 &> "${job_info_dir}/log"
 
 # process telemetry data #######################################################
 kill -INT "${COPROC_PID}"
